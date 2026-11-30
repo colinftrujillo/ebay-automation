@@ -1,0 +1,8 @@
+{
+  "skuPrefix": "CT",
+  "inboxPath": "/mnt/c/Users/CFTOr/OneDrive/ebay-inbox",
+  "photoRepo": { "owner": "colinftrujillo", "name": "ebay-automation", "branch": "main" },
+  "location": "",
+  "policies": { "shipping": "", "return": "", "payment": "" },
+  "defaults": { "format": "FixedPrice", "duration": "GTC", "quantity": 1, "bestOffer": true }
+}

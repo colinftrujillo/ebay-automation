@@ -1,0 +1,81 @@
+{
+  "sku": "CT-0005",
+  "status": "ready",
+  "categoryId": "139973",
+  "title": "007 Agent Under Fire Sony PlayStation 2 PS2 Greatest Hits Disc and Case NTSC EA",
+  "price": 8.99,
+  "bestOffer": {
+    "autoAccept": 7.5,
+    "minimum": 5.5
+  },
+  "conditionId": 3000,
+  "flaws": [
+    "No manual",
+    "Moderate surface scratches on the disc's play side (see photo)",
+    "Wear on the cover's red Greatest Hits header strip"
+  ],
+  "measurements": {},
+  "specifics": {
+    "Game Name": {
+      "value": "007: Agent Under Fire",
+      "confirmed": true
+    },
+    "Platform": {
+      "value": "Sony PlayStation 2",
+      "confirmed": true
+    },
+    "Publisher": {
+      "value": "EA",
+      "confirmed": true
+    },
+    "Genre": {
+      "value": "Shooter",
+      "confirmed": false
+    },
+    "Rating": {
+      "value": "T-Teen",
+      "confirmed": true
+    },
+    "Region Code": {
+      "value": "NTSC-U/C (US/Canada)",
+      "confirmed": true
+    },
+    "Release Year": {
+      "value": "2001",
+      "confirmed": false
+    },
+    "MPN": {
+      "value": "SLUS-20265GH",
+      "confirmed": true
+    },
+    "Video Game Series": {
+      "value": "James Bond",
+      "confirmed": false
+    }
+  },
+  "description": "<p>007: Agent Under Fire for Sony PlayStation 2, Greatest Hits edition (NTSC-U/C, SLUS-20265GH), EA Games. Rated T for Teen.</p><p><b>Includes:</b> original Greatest Hits case with cover art and the game disc. <b>No manual.</b></p><p><b>Condition:</b> Pre-owned. Moderate surface scratches on the disc's play side. Some wear on the cover's red header strip. Please see all photos.</p>",
+  "photos": [
+    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0005/1.jpg",
+    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0005/2.jpg",
+    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0005/3.jpg"
+  ],
+  "comps": [
+    {
+      "title": "007 Agent Under Fire [Greatest Hits] PS2 loose (PriceCharting)",
+      "price": 7.79,
+      "size": "",
+      "condition": "Loose",
+      "source": "PriceCharting",
+      "url": "https://www.pricecharting.com/game/playstation-2/007-agent-under-fire-greatest-hits"
+    },
+    {
+      "title": "007 Agent Under Fire [Greatest Hits] PS2 CIB (PriceCharting)",
+      "price": 7.96,
+      "size": "",
+      "condition": "CIB",
+      "source": "PriceCharting",
+      "url": "https://www.pricecharting.com/game/playstation-2/007-agent-under-fire-greatest-hits"
+    }
+  ],
+  "notes": "Low value; consider bundling with other PS2 games. Not tested by me - ask seller if disc plays."
+}

@@ -1,8 +1,8 @@
 {
   "sku": "CT-0009",
-  "status": "draft",
-  "categoryId": "",
-  "title": "",
+  "status": "ready",
+  "categoryId": "22696",
+  "title": "Yakoda Supply Convertible Utility Pack Black Multicam Camo Hip Pack Fishing",
   "price": 54.99,
   "bestOffer": {
     "autoAccept": 48.0,
@@ -19,12 +19,28 @@
       "value": "Yakoda Supply",
       "confirmed": true
     },
+    "Type": {
+      "value": "Waist Pack",
+      "confirmed": true
+    },
     "Color": {
-      "value": "Black Multicam",
+      "value": "Black",
+      "confirmed": true
+    },
+    "Features": {
+      "value": "Soft Sided",
+      "confirmed": true
+    },
+    "Material": {
+      "value": "Nylon",
+      "confirmed": false
+    },
+    "Vintage": {
+      "value": "No",
       "confirmed": true
     }
   },
-  "description": "",
+  "description": "<p>Yakoda Supply Convertible Utility Pack in Black Multicam camo.</p><p>Main zip compartment with mesh and slip pockets inside, front zip pocket with mesh panel, webbing loops on the front, and a wide waist belt with buckles.</p><p><b>Condition:</b> Pre-owned. Several small holes / melted spots in the waist belt webbing (pictured). General wear and light dirt on the outside. Please see all photos.</p>",
   "photos": [
     "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0009/1.jpg",
     "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0009/2.jpg",

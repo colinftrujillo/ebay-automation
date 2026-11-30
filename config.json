@@ -2,7 +2,7 @@
   "skuPrefix": "CT",
   "inboxPath": "/mnt/c/Users/CFTOr/OneDrive/ebay-inbox",
   "photoRepo": { "owner": "colinftrujillo", "name": "ebay-automation", "branch": "main" },
-  "location": "",
-  "policies": { "shipping": "", "return": "", "payment": "" },
+  "location": "Broomfield, CO",
+  "policies": { "shipping": "Buyer Pays Flat Ground Light", "return": "No Returns", "payment": "Standard Payment" },
   "defaults": { "format": "FixedPrice", "duration": "GTC", "quantity": 1, "bestOffer": true }
 }

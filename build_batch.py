@@ -55,6 +55,10 @@ for sku in skus:
     put("ReturnProfileName", cfg["policies"]["return"])
     put("PaymentProfileName", cfg["policies"]["payment"])
     assert len(item["title"]) <= 80, item["title"]
+    # eBay hides listings with web addresses ("Offering to Buy or Sell Outside of eBay").
+    import re
+    web = re.findall(r"https?://|www\.|[\w-]+\.(?:com|net|org|io|co|shop|store)\b", item["title"] + item["description"])
+    assert not web, f'{item["sku"]}: remove web address from title/description: {web}'
     w.writerow(r)
 
 # Item rows go directly under the header, in place of the template's blank

@@ -1,0 +1,319 @@
+{
+  "sku": "CT-0007",
+  "status": "draft",
+  "categoryId": "139971",
+  "title": "",
+  "price": 0,
+  "bestOffer": {
+    "autoAccept": 0,
+    "minimum": 0
+  },
+  "conditionId": 3000,
+  "flaws": [
+    "Possible crack/deep scratch at top-right of screen glass - awaiting seller confirmation"
+  ],
+  "measurements": {},
+  "specifics": {
+    "Brand": {
+      "value": "Retroid",
+      "confirmed": true
+    },
+    "Model": {
+      "value": "Retroid Pocket 3+",
+      "confirmed": true
+    },
+    "Type": {
+      "value": "Handheld System",
+      "confirmed": true
+    },
+    "Color": {
+      "value": "Black",
+      "confirmed": true
+    },
+    "Storage Capacity": {
+      "value": "128 GB",
+      "confirmed": false
+    },
+    "Charger Included": {
+      "value": "No",
+      "confirmed": true
+    }
+  },
+  "description": "",
+  "photos": [],
+  "comps": [
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 100,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 50,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 66,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 110,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 45,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 89,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 120,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 99,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 99.99,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 75,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 39,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 66,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 100,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 99.99,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 100,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 110,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 105,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 109.99,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 120,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 99.99,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 99.99,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 70,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 105,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 105,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 100,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 85,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 75,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 75,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 99.99,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 105,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ used, working",
+      "price": 66,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ for parts (broken button / damaged)",
+      "price": 44.99,
+      "size": "",
+      "condition": "For parts",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ for parts (broken button / damaged)",
+      "price": 60,
+      "size": "",
+      "condition": "For parts",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Retroid Pocket 3+ for parts (broken button / damaged)",
+      "price": 65,
+      "size": "",
+      "condition": "For parts",
+      "source": "eBay sold (pasted by Colin, Oct-Nov 2026)",
+      "url": ""
+    }
+  ],
+  "notes": "Includes zip carrying case. No charger, no SD card. Working 3+ sold median ~$100 (BIN ~$100-110, auctions $66-75); parts-only $45-65."
+}

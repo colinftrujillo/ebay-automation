@@ -1,0 +1,163 @@
+{
+  "sku": "CT-0003",
+  "status": "ready",
+  "categoryId": "15687",
+  "title": "Lacoste Pima Cotton Crew Neck Tee Mens XXL 2XL FR 7 Black Regular Fit Croc Logo",
+  "price": 19.99,
+  "bestOffer": {
+    "autoAccept": 17.0,
+    "minimum": 13.0
+  },
+  "conditionId": 3000,
+  "flaws": [
+    "Some surface lint visible in close-up; no holes or stains seen"
+  ],
+  "measurements": {},
+  "specifics": {
+    "Brand": {
+      "value": "Lacoste",
+      "confirmed": true
+    },
+    "Size Type": {
+      "value": "Regular",
+      "confirmed": true
+    },
+    "Size": {
+      "value": "2XL",
+      "confirmed": true
+    },
+    "Color": {
+      "value": "Black",
+      "confirmed": true
+    },
+    "Department": {
+      "value": "Men",
+      "confirmed": false
+    },
+    "Type": {
+      "value": "T-Shirt",
+      "confirmed": true
+    },
+    "Style": {
+      "value": "Basic",
+      "confirmed": false
+    },
+    "Sleeve Length": {
+      "value": "Short Sleeve",
+      "confirmed": true
+    },
+    "Pattern": {
+      "value": "Solid",
+      "confirmed": true
+    },
+    "Neckline": {
+      "value": "Crew Neck",
+      "confirmed": true
+    },
+    "Country of Origin": {
+      "value": "Peru",
+      "confirmed": true
+    },
+    "Material": {
+      "value": "Cotton",
+      "confirmed": true
+    },
+    "Fit": {
+      "value": "Regular",
+      "confirmed": true
+    },
+    "Vintage": {
+      "value": "No",
+      "confirmed": true
+    },
+    "Fabric Type": {
+      "value": "Jersey",
+      "confirmed": false
+    },
+    "Accents": {
+      "value": "Logo",
+      "confirmed": true
+    },
+    "Handmade": {
+      "value": "No",
+      "confirmed": true
+    },
+    "Personalize": {
+      "value": "No",
+      "confirmed": true
+    }
+  },
+  "description": "<p>Lacoste crew neck T-shirt in black with the green crocodile logo patch on the chest.</p><p><b>Size:</b> FR 7 / US XXL, Regular Fit (tag).</p><p><b>Condition:</b> Pre-owned, good. Some surface lint visible up close. No holes or stains seen. Please see all photos.</p><p><b>Material:</b> 100% Pima cotton. Made in Peru.</p>",
+  "photos": [
+    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0003/1.jpg",
+    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0003/2.jpg",
+    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0003/3.jpg"
+  ],
+  "comps": [
+    {
+      "title": "Lacoste 100% Pima Cotton T-Shirt Gray Regular Fit Crew Neck Sz XL",
+      "price": 10,
+      "size": "XL",
+      "condition": "Pre-owned",
+      "source": "Poshmark (sold)",
+      "url": "https://poshmark.com/listing/Lacoste-100-Pima-Cotton-TShirt-Gray-Regular-Fit-Crew-Neck-Sz-XL-Crocodile-6aef805cf09fc878f5d8c519"
+    },
+    {
+      "title": "Lacoste Pima Cotton Regular Fit T-Shirt Blue Size XXL Like New",
+      "price": 15,
+      "size": "XXL",
+      "condition": "Pre-owned",
+      "source": "Poshmark (sold)",
+      "url": "https://poshmark.com/listing/Lacoste-Pima-Cotton-Regular-Fit-TShirt-Mens-Pima-Cotton-Blue-Size-XXL-Like-New-6aee378f6c358380fdbb5537"
+    },
+    {
+      "title": "Men's black Lacoste XL size 7 Pima cotton t shirt",
+      "price": 15,
+      "size": "FR 7",
+      "condition": "Pre-owned",
+      "source": "Poshmark (sold)",
+      "url": ""
+    },
+    {
+      "title": "LACOSTE 100% Pima Cotton T-Shirt SZ XXL",
+      "price": 16,
+      "size": "XXL",
+      "condition": "Pre-owned",
+      "source": "Poshmark (sold)",
+      "url": ""
+    },
+    {
+      "title": "Lacoste Pima Cotton T-shirt",
+      "price": 20,
+      "size": "XXL",
+      "condition": "Pre-owned",
+      "source": "Poshmark (sold)",
+      "url": ""
+    },
+    {
+      "title": "Lacoste Pima Cotton T-shirt",
+      "price": 12,
+      "size": "XXL",
+      "condition": "Pre-owned",
+      "source": "Poshmark (sold)",
+      "url": ""
+    },
+    {
+      "title": "Lacoste TH6709 Mens White Regular Fit Crew Neck Pima Cotton T-Shirt 3XL",
+      "price": 25,
+      "size": "3XL",
+      "condition": "Pre-owned",
+      "source": "Poshmark (sold)",
+      "url": "https://poshmark.com/listing/Lacoste-TH6709-Mens-White-Regular-Fit-Crew-Neck-Pima-Cotton-TShirt-3XL-6abdf99c7d90575338d0ba13"
+    },
+    {
+      "title": "NWT Lacoste Pima Cotton T-Shirt (new, for reference)",
+      "price": 35,
+      "size": "XXL",
+      "condition": "New with tags",
+      "source": "Poshmark (sold)",
+      "url": ""
+    }
+  ],
+  "notes": "Used XL/XXL Pima tee sold median ~$15 (range $10-25); NWT ~$30-35. Retail ~$55-70."
+}

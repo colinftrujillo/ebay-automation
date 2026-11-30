@@ -2,7 +2,7 @@
 
 Usage: python3 build_batch.py <template.csv> <out.csv> SKU [SKU ...]
 
-Copies the template byte-for-byte (info lines + header unchanged) and appends one row per item.
+Keeps the template's info lines and header exactly; puts one row per item directly under the header.
 """
 import csv, io, json, sys
 from pathlib import Path
@@ -57,7 +57,17 @@ for sku in skus:
     assert len(item["title"]) <= 80, item["title"]
     w.writerow(r)
 
-body = raw if raw.endswith(nl.encode()) else raw + nl.encode()
+# Item rows go directly under the header, in place of the template's blank
+# placeholder lines; the Info lines stay below, unchanged. eBay ignores rows after the Info block.
+bom = "\ufeff" if raw.startswith(b"\xef\xbb\xbf") else ""
+lines = text.split(nl)
+h = next(i for i, l in enumerate(lines) if l.startswith("*Action"))
+blank = 0
+while h + 1 + blank < len(lines) and lines[h + 1 + blank] == "":
+    blank += 1
+new_rows = buf.getvalue().split(nl)[:-1]
+keep_blank = max(blank - len(new_rows), 0)
+lines = lines[:h + 1] + new_rows + [""] * keep_blank + lines[h + 1 + blank:]
 out.parent.mkdir(parents=True, exist_ok=True)
-out.write_bytes(body + buf.getvalue().encode("utf-8"))
+out.write_bytes((bom + nl.join(lines)).encode("utf-8"))
 print(f"wrote {out} with {len(skus)} item(s)")

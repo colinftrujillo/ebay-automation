@@ -2,7 +2,7 @@
   "sku": "CT-0004",
   "status": "ready",
   "categoryId": "139973",
-  "title": "The Sims 2 Sony PlayStation 2 PS2 Complete in Box CIB with Manual NTSC EA 2005",
+  "title": "The Sims 2 PS2 PlayStation 2 Complete CIB with Manual Tested Working NTSC EA",
   "price": 15.99,
   "bestOffer": {
     "autoAccept": 14.0,
@@ -55,7 +55,7 @@
       "confirmed": true
     }
   },
-  "description": "<p>The Sims 2 for Sony PlayStation 2 (NTSC-U/C, SLUS-21265), published by EA. Rated T for Teen. EyeToy enhanced.</p><p><b>Includes:</b> original case, cover art, manual and game disc (complete in box).</p><p><b>Condition:</b> Pre-owned. Light surface scratches on the disc's play side. Case and manual in good shape. Please see all photos.</p>",
+  "description": "<p>The Sims 2 for Sony PlayStation 2 (NTSC-U/C, SLUS-21265), published by EA. Rated T for Teen. EyeToy enhanced.</p><p><b>Includes:</b> original case, cover art, manual and game disc (complete in box).</p><p><b>Condition:</b> Pre-owned. Tested and working. Light surface scratches on the disc's play side. Case and manual in good shape. Please see all photos.</p>",
   "photos": [
     "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0004/1.jpg",
     "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0004/2.jpg",
@@ -79,5 +79,5 @@
       "url": "https://www.pricecharting.com/game/playstation-2/the-sims-2"
     }
   ],
-  "notes": "Untested by me - ask seller whether disc plays. Back cover photo missing. Condition ID 3000 (check results file; video games may use other IDs)."
+  "notes": "Back cover photo missing. Condition ID 3000 (check results file; video games may use other IDs). Seller confirmed tested and working (2026-11-29)."
 }

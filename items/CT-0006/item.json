@@ -2,7 +2,7 @@
   "sku": "CT-0006",
   "status": "ready",
   "categoryId": "139973",
-  "title": "Fatal Frame II Crimson Butterfly PS2 PlayStation 2 Complete CIB w/ Manual Tecmo",
+  "title": "Fatal Frame II Crimson Butterfly PS2 Complete CIB w/ Manual Tested Tecmo NTSC",
   "price": 164.99,
   "bestOffer": {
     "autoAccept": 145.0,
@@ -52,7 +52,7 @@
       "confirmed": false
     }
   },
-  "description": "<p>Fatal Frame II: Crimson Butterfly for Sony PlayStation 2 (NTSC-U/C, SLUS-20766), published by Tecmo. Rated M for Mature.</p><p><b>Includes:</b> original case, cover art, manual and game disc (complete in box).</p><p><b>Condition:</b> Pre-owned. Partial store sticker remnant over the PlayStation logo at the top-right of the case. Light surface scratches on the disc's play side. Manual in good shape. Please see all photos.</p>",
+  "description": "<p>Fatal Frame II: Crimson Butterfly for Sony PlayStation 2 (NTSC-U/C, SLUS-20766), published by Tecmo. Rated M for Mature.</p><p><b>Includes:</b> original case, cover art, manual and game disc (complete in box).</p><p><b>Condition:</b> Pre-owned. Tested and working. Partial store sticker remnant over the PlayStation logo at the top-right of the case. Light surface scratches on the disc's play side. Manual in good shape. Please see all photos.</p>",
   "photos": [
     "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0006/1.jpg",
     "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0006/2.jpg",
@@ -116,5 +116,5 @@
       "url": ""
     }
   ],
-  "notes": "High-value title. Ship in a padded box/bubble mailer. Ask seller if tested. Back cover photo would help buyers check authenticity. Repriced to $164.99 after seller reported last sales $150, $190, $125 (median $150)."
+  "notes": "High-value title. Ship in a padded box/bubble mailer. Back cover photo would help buyers check authenticity. Repriced to $164.99 after seller reported last sales $150, $190, $125 (median $150). Seller confirmed tested and working (2026-11-29)."
 }

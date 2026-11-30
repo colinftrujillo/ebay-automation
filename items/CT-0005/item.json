@@ -2,7 +2,7 @@
   "sku": "CT-0005",
   "status": "ready",
   "categoryId": "139973",
-  "title": "007 Agent Under Fire Sony PlayStation 2 PS2 Greatest Hits Disc and Case NTSC EA",
+  "title": "007 Agent Under Fire PS2 PlayStation 2 Greatest Hits Disc & Case Tested NTSC EA",
   "price": 8.99,
   "bestOffer": {
     "autoAccept": 7.5,
@@ -53,7 +53,7 @@
       "confirmed": false
     }
   },
-  "description": "<p>007: Agent Under Fire for Sony PlayStation 2, Greatest Hits edition (NTSC-U/C, SLUS-20265GH), EA Games. Rated T for Teen.</p><p><b>Includes:</b> original Greatest Hits case with cover art and the game disc. <b>No manual.</b></p><p><b>Condition:</b> Pre-owned. Moderate surface scratches on the disc's play side. Some wear on the cover's red header strip. Please see all photos.</p>",
+  "description": "<p>007: Agent Under Fire for Sony PlayStation 2, Greatest Hits edition (NTSC-U/C, SLUS-20265GH), EA Games. Rated T for Teen.</p><p><b>Includes:</b> original Greatest Hits case with cover art and the game disc. <b>No manual.</b></p><p><b>Condition:</b> Pre-owned. Tested and working. Moderate surface scratches on the disc's play side. Some wear on the cover's red header strip. Please see all photos.</p>",
   "photos": [
     "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0005/1.jpg",
     "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0005/2.jpg",
@@ -77,5 +77,5 @@
       "url": "https://www.pricecharting.com/game/playstation-2/007-agent-under-fire-greatest-hits"
     }
   ],
-  "notes": "Low value; consider bundling with other PS2 games. Not tested by me - ask seller if disc plays."
+  "notes": "Low value; consider bundling with other PS2 games. Seller confirmed tested and working (2026-11-29)."
 }

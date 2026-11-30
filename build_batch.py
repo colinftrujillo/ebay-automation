@@ -57,8 +57,10 @@ for sku in skus:
     assert len(item["title"]) <= 80, item["title"]
     # eBay hides listings with web addresses ("Offering to Buy or Sell Outside of eBay").
     import re
-    web = re.findall(r"https?://|www\.|[\w-]+\.(?:com|net|org|io|co|shop|store)\b", item["title"] + item["description"])
-    assert not web, f'{item["sku"]}: remove web address from title/description: {web}'
+    listing_text = " ".join([item["title"], item["description"]] + [str(v["value"]) for v in item["specifics"].values()])
+    web = re.findall(r"https?://|www\.|@|[\w-]+\.(?:com|net|org|io|co|shop|store|us)\b|\(?\d{3}\)?[ .-]\d{3}[ .-]\d{4}", listing_text, re.I)
+    assert not web, f'{item["sku"]}: remove web address/contact info from title/description/specifics: {web}'
+    assert item.get("photosChecked"), f'{item["sku"]}: check photos for web addresses/contact info, then set "photosChecked": true'
     w.writerow(r)
 
 # Item rows go directly under the header, in place of the template's blank

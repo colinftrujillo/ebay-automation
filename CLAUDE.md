@@ -12,6 +12,7 @@ I usually drive you from my phone through Remote Control, so keep replies short 
 - **For price research,** use web search plus light fetching of public pages on other resale sites (Poshmark, Mercari, Grailed). Keep it to a handful of pages per item.
 - **Never invent brand, size, material or authenticity.** Read them off the tags. If you can't tell, say so and ask.
 - **Don't call anything "vintage"** unless it's 20+ years old.
+- **No web addresses or contact info anywhere in a listing:** title, description, specifics or photos. Not even a brand's site printed on a tag. eBay hides the listing under its "Offering to buy or sell outside of eBay" policy (this happened to CT-0002). Leave such tag photos out or blur the text, and set `"photosChecked": true` in `item.json` only after looking. `build_batch.py` refuses to build otherwise.
 - **Only use the official eBay template.** Keep its info lines and header row exactly as downloaded. Don't add columns it doesn't have.
 - **Don't use eBay's "Create drafts" template.** It drops condition, shipping/return policies and other fields. Always use the **"Create new listings"** template.
 

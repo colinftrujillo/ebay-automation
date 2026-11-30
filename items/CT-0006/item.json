@@ -3,10 +3,10 @@
   "status": "ready",
   "categoryId": "139973",
   "title": "Fatal Frame II Crimson Butterfly PS2 PlayStation 2 Complete CIB w/ Manual Tecmo",
-  "price": 149.99,
+  "price": 164.99,
   "bestOffer": {
-    "autoAccept": 132.0,
-    "minimum": 120.0
+    "autoAccept": 145.0,
+    "minimum": 125.0
   },
   "conditionId": 3000,
   "flaws": [
@@ -90,7 +90,31 @@
       "condition": "Loose",
       "source": "PriceCharting",
       "url": "https://www.pricecharting.com/game/playstation-2/fatal-frame-2"
+    },
+    {
+      "title": "Fatal Frame II PS2 recent sale (reported by Colin)",
+      "price": 150,
+      "size": "",
+      "condition": "",
+      "source": "eBay sold (checked by Colin, Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Fatal Frame II PS2 recent sale (reported by Colin)",
+      "price": 190,
+      "size": "",
+      "condition": "",
+      "source": "eBay sold (checked by Colin, Nov 2026)",
+      "url": ""
+    },
+    {
+      "title": "Fatal Frame II PS2 recent sale (reported by Colin)",
+      "price": 125,
+      "size": "",
+      "condition": "",
+      "source": "eBay sold (checked by Colin, Nov 2026)",
+      "url": ""
     }
   ],
-  "notes": "High-value title. Ship in a padded box/bubble mailer. Ask seller if tested. Back cover photo would help buyers check authenticity."
+  "notes": "High-value title. Ship in a padded box/bubble mailer. Ask seller if tested. Back cover photo would help buyers check authenticity. Repriced to $164.99 after seller reported last sales $150, $190, $125 (median $150)."
 }

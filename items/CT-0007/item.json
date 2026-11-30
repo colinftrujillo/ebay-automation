@@ -1,8 +1,8 @@
 {
   "sku": "CT-0007",
-  "status": "draft",
+  "status": "ready",
   "categoryId": "139971",
-  "title": "",
+  "title": "Retroid Pocket 3+ Plus Handheld Console 4GB 128GB Black w/ Case Tested Working",
   "price": 109.99,
   "bestOffer": {
     "autoAccept": 95.0,
@@ -32,15 +32,22 @@
     },
     "Storage Capacity": {
       "value": "128 GB",
-      "confirmed": false
+      "confirmed": true
+    },
+    "Connectivity": {
+      "value": "USB-C",
+      "confirmed": true
     },
     "Charger Included": {
       "value": "No",
       "confirmed": true
     }
   },
-  "description": "",
-  "photos": [],
+  "description": "<p>Retroid Pocket 3+ (Plus) Android retro handheld game console in black, 4GB RAM / 128GB storage.</p><p><b>Condition:</b> Pre-owned. Tested and working. The installed screen protector has a scratch at the top right; the screen underneath is not damaged. Normal light wear. Please see all photos.</p><p><b>Included:</b> Retroid Pocket 3+ and zippered carrying case.<br><b>Not included:</b> charger/cable, SD card.</p><p>Factory reset before shipping.</p>",
+  "photos": [
+    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0007/1.jpg",
+    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0007/2.jpg"
+  ],
   "comps": [
     {
       "title": "Retroid Pocket 3+ used, working",

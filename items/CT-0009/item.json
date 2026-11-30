@@ -1,0 +1,45 @@
+{
+  "sku": "CT-0009",
+  "status": "draft",
+  "categoryId": "",
+  "title": "",
+  "price": 0,
+  "bestOffer": {
+    "autoAccept": 0,
+    "minimum": 0
+  },
+  "conditionId": 3000,
+  "flaws": [
+    "Several small holes / melted spots in the waist belt webbing",
+    "General wear and light dirt on exterior"
+  ],
+  "measurements": {},
+  "specifics": {
+    "Brand": {
+      "value": "Yakoda Supply",
+      "confirmed": true
+    },
+    "Color": {
+      "value": "Black Multicam",
+      "confirmed": true
+    }
+  },
+  "description": "",
+  "photos": [
+    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0009/1.jpg",
+    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0009/2.jpg",
+    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0009/3.jpg",
+    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0009/4.jpg"
+  ],
+  "comps": [
+    {
+      "title": "Yakoda Utility Pack Black Multicam (new retail)",
+      "price": 69,
+      "size": "",
+      "condition": "New",
+      "source": "Retail (Bearsden / Anglers All)",
+      "url": "https://bearsden.com/products/yakoda-utility-pack"
+    }
+  ],
+  "notes": "Label: Yakoda Supply, Designed in Colorado. Likely the standard Utility Pack (hip pack), not the Convertible. Needs category template + sold comps."
+}

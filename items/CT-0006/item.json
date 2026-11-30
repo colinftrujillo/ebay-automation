@@ -1,0 +1,96 @@
+{
+  "sku": "CT-0006",
+  "status": "ready",
+  "categoryId": "139973",
+  "title": "Fatal Frame II Crimson Butterfly PS2 PlayStation 2 Complete CIB w/ Manual Tecmo",
+  "price": 149.99,
+  "bestOffer": {
+    "autoAccept": 132.0,
+    "minimum": 120.0
+  },
+  "conditionId": 3000,
+  "flaws": [
+    "Partial store sticker remnant over the PlayStation logo, top-right of the case front",
+    "Light surface scratches on the disc's play side (see photo)"
+  ],
+  "measurements": {},
+  "specifics": {
+    "Game Name": {
+      "value": "Fatal Frame II: Crimson Butterfly",
+      "confirmed": true
+    },
+    "Platform": {
+      "value": "Sony PlayStation 2",
+      "confirmed": true
+    },
+    "Publisher": {
+      "value": "Tecmo",
+      "confirmed": true
+    },
+    "Genre": {
+      "value": "Survival Horror",
+      "confirmed": false
+    },
+    "Rating": {
+      "value": "M - Mature",
+      "confirmed": true
+    },
+    "Region Code": {
+      "value": "NTSC-U/C (US/Canada)",
+      "confirmed": true
+    },
+    "Release Year": {
+      "value": "2003",
+      "confirmed": false
+    },
+    "MPN": {
+      "value": "SLUS-20766",
+      "confirmed": true
+    },
+    "Video Game Series": {
+      "value": "Fatal Frame",
+      "confirmed": false
+    }
+  },
+  "description": "<p>Fatal Frame II: Crimson Butterfly for Sony PlayStation 2 (NTSC-U/C, SLUS-20766), published by Tecmo. Rated M for Mature.</p><p><b>Includes:</b> original case, cover art, manual and game disc (complete in box).</p><p><b>Condition:</b> Pre-owned. Partial store sticker remnant over the PlayStation logo at the top-right of the case. Light surface scratches on the disc's play side. Manual in good shape. Please see all photos.</p>",
+  "photos": [
+    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0006/1.jpg",
+    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0006/2.jpg",
+    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0006/3.jpg"
+  ],
+  "comps": [
+    {
+      "title": "Fatal Frame 2 PS2 CIB (PriceCharting guide)",
+      "price": 136.3,
+      "size": "",
+      "condition": "CIB",
+      "source": "PriceCharting",
+      "url": "https://www.pricecharting.com/game/playstation-2/fatal-frame-2"
+    },
+    {
+      "title": "Fatal Frame 2 PS2 CIB eBay sale Oct 30 2026 (via PriceCharting)",
+      "price": 159.99,
+      "size": "",
+      "condition": "CIB",
+      "source": "PriceCharting sales log",
+      "url": "https://www.pricecharting.com/game/playstation-2/fatal-frame-2"
+    },
+    {
+      "title": "Fatal Frame 2 PS2 CIB eBay sale Oct 26 2026 (via PriceCharting)",
+      "price": 130.0,
+      "size": "",
+      "condition": "CIB",
+      "source": "PriceCharting sales log",
+      "url": "https://www.pricecharting.com/game/playstation-2/fatal-frame-2"
+    },
+    {
+      "title": "Fatal Frame 2 PS2 loose (PriceCharting)",
+      "price": 92.55,
+      "size": "",
+      "condition": "Loose",
+      "source": "PriceCharting",
+      "url": "https://www.pricecharting.com/game/playstation-2/fatal-frame-2"
+    }
+  ],
+  "notes": "High-value title. Ship in a padded box/bubble mailer. Ask seller if tested. Back cover photo would help buyers check authenticity."
+}

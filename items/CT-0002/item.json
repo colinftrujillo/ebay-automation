@@ -1,0 +1,205 @@
+{
+  "sku": "CT-0002",
+  "status": "ready",
+  "categoryId": "15687",
+  "title": "Vintage 2002 Dragon Ball Z Goku Super Saiyan Tee Mens L Black Olaes Anime Y2K",
+  "price": 54.99,
+  "bestOffer": {
+    "autoAccept": 48.0,
+    "minimum": 35.0
+  },
+  "conditionId": 3000,
+  "flaws": [
+    "Overall fading to the black (expected for age); no holes or stains seen in photos"
+  ],
+  "measurements": {},
+  "specifics": {
+    "Brand": {
+      "value": "Dragon Ball Z",
+      "confirmed": true
+    },
+    "Size Type": {
+      "value": "Regular",
+      "confirmed": true
+    },
+    "Size": {
+      "value": "L",
+      "confirmed": true
+    },
+    "Color": {
+      "value": "Black",
+      "confirmed": true
+    },
+    "Department": {
+      "value": "Men",
+      "confirmed": false
+    },
+    "Type": {
+      "value": "T-Shirt",
+      "confirmed": true
+    },
+    "Style": {
+      "value": "Vintage",
+      "confirmed": true
+    },
+    "Theme": {
+      "value": "Anime",
+      "confirmed": true
+    },
+    "Sleeve Length": {
+      "value": "Short Sleeve",
+      "confirmed": true
+    },
+    "Character": {
+      "value": "Goku",
+      "confirmed": true
+    },
+    "Pattern": {
+      "value": "Graphic Print",
+      "confirmed": true
+    },
+    "Character Family": {
+      "value": "Dragon Ball",
+      "confirmed": true
+    },
+    "Neckline": {
+      "value": "Crew Neck",
+      "confirmed": true
+    },
+    "Country of Origin": {
+      "value": "Mexico",
+      "confirmed": true
+    },
+    "Material": {
+      "value": "Cotton",
+      "confirmed": true
+    },
+    "Fit": {
+      "value": "Regular",
+      "confirmed": false
+    },
+    "Vintage": {
+      "value": "Yes",
+      "confirmed": true
+    },
+    "Fabric Type": {
+      "value": "Jersey",
+      "confirmed": false
+    },
+    "Accents": {
+      "value": "Glitter",
+      "confirmed": true
+    },
+    "Product Line": {
+      "value": "Olaes Design",
+      "confirmed": true
+    },
+    "Handmade": {
+      "value": "No",
+      "confirmed": true
+    },
+    "Personalize": {
+      "value": "No",
+      "confirmed": true
+    },
+    "Year Manufactured": {
+      "value": "2000-2009",
+      "confirmed": true
+    },
+    "Garment Care": {
+      "value": "Machine Washable",
+      "confirmed": true
+    }
+  },
+  "description": "<p>Vintage Dragon Ball Z tee by Olaes Design. Large back print of Super Saiyan Goku powering up in flames with the Dragon Ball Z logo and Goku kanji symbol, with glitter accents. Small Dragon Ball Z logo on the front chest.</p><p>Graphic marked &copy; 2001 Bird Studio/Shueisha, Toei Animation, licensed by FUNimation. Tag marked &copy; 2002 (olaesdesign.com).</p><p><b>Size:</b> L (tag).</p><p><b>Condition:</b> Pre-owned, good vintage condition. Overall fading to the black from age and washing. Prints are intact. No holes or stains seen. Please see all photos.</p><p><b>Material:</b> 100% cotton. Assembled in Mexico of USA parts.</p>",
+  "photos": [
+    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0002/1.jpg",
+    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0002/2.jpg",
+    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0002/3.jpg",
+    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0002/4.jpg",
+    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0002/5.jpg"
+  ],
+  "comps": [
+    {
+      "title": "Vintage 2001 Dragon Ball Z Goku Tee T Shirt Size Large",
+      "price": 48,
+      "size": "L",
+      "condition": "Pre-owned",
+      "source": "Poshmark (sold)",
+      "url": ""
+    },
+    {
+      "title": "DRAGON BALL Z Anime Abstract Blue Mens Sz L Short Sleeve Shirt VTG Y2K 2001 RARE",
+      "price": 79,
+      "size": "L",
+      "condition": "Pre-owned",
+      "source": "Poshmark (sold)",
+      "url": "https://poshmark.com/listing/DRAGON-BALL-Z-Anime-Abstract-Blue-Mens-Sz-L-Short-Sleeve-Shirt-VTG-Y2K-2001-RARE-699dd85be48e8607000707c7"
+    },
+    {
+      "title": "Vintage DBZ Dragon Ball Z Mens Anime T-Shirt Size M Black Short Sleeve 2001 Y2K",
+      "price": 50,
+      "size": "M",
+      "condition": "Pre-owned",
+      "source": "Poshmark (sold)",
+      "url": ""
+    },
+    {
+      "title": "Vintage Y2K 2001 Dragon Ball Z Super Saiyan Goku Anime Shirt Size XXL",
+      "price": 68,
+      "size": "XXL",
+      "condition": "Pre-owned",
+      "source": "Poshmark (sold)",
+      "url": ""
+    },
+    {
+      "title": "2002 Vintage Dragon Ball Z Shirt Size XL",
+      "price": 50,
+      "size": "XL",
+      "condition": "Pre-owned",
+      "source": "Poshmark (sold)",
+      "url": ""
+    },
+    {
+      "title": "Dragon Ball Z shirt Super Saiyan GOKU XL VTG 2001",
+      "price": 30,
+      "size": "XL",
+      "condition": "Pre-owned",
+      "source": "Poshmark (sold)",
+      "url": ""
+    },
+    {
+      "title": "Vintage 2001 Dragon Ball Z DBZ SS Goku Graphic Short Sleeve Black T-Shirt Size L",
+      "price": 15,
+      "size": "L",
+      "condition": "Pre-owned",
+      "source": "Grailed (sold)",
+      "url": "https://www.grailed.com/listings/4730498-vintage-vintage-2001-dragon-ball-z-dbz-ss-goku-graphic-short-sleeve-black-t-shirt-size-l"
+    },
+    {
+      "title": "Vintage 2001 DBZ Dragon Ball Z Goku Gohan Tee Shirt Navy",
+      "price": 30,
+      "size": "",
+      "condition": "Pre-owned",
+      "source": "Grailed (sold)",
+      "url": "https://www.grailed.com/listings/7956552-vintage-vintage-2001-dbz-dragon-ball-z-goku-gohan-tee-shirt-navy"
+    },
+    {
+      "title": "Vintage Dragon Ball Z DBZ Goku T-Shirt Red XL 2001",
+      "price": 65,
+      "size": "XL",
+      "condition": "Pre-owned",
+      "source": "Grailed (sold)",
+      "url": "https://www.grailed.com/listings/6837405-japanese-brand-x-vintage-dragon-ball-z-dbz-goku-t-shirt-red-xlarge-xl-anime-manga-tee-2001"
+    },
+    {
+      "title": "Rare Vintage Dragon Ball Z Goku Super Saiyan T-shirt 2002 (Olaes, kids L)",
+      "price": 123.58,
+      "size": "Kids L",
+      "condition": "Pre-owned",
+      "source": "Etsy (asking)",
+      "url": "https://www.etsy.com/listing/1725371246/rare-vintage-dragon-ball-z-goku-super"
+    }
+  ],
+  "notes": "Sold-comp median ~$50 (2001-02 DBZ tees, M-XXL). Olaes asking prices $100-130 but no Olaes sold comps found. Some Olaes tees are kids' sizes; tag only says L - confirm adult size."
+}

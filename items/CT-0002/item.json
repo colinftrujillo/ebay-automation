@@ -116,8 +116,7 @@
     "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0002/1.jpg",
     "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0002/2.jpg",
     "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0002/3.jpg",
-    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0002/4.jpg",
-    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0002/6.jpg"
+    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0002/4.jpg"
   ],
   "comps": [
     {
@@ -281,5 +280,5 @@
       "url": ""
     }
   ],
-  "notes": "Sold-comp median ~$50 (2001-02 DBZ tees, M-XXL). Olaes asking prices $100-130 but no Olaes sold comps found. Some Olaes tees are kids' sizes; tag only says L - confirm adult size. Price $99.99 per seller; eBay sold adult 2002 DBZ tees median ~$84 (range $70-108). Kids sizes sold $20-30, so size check matters. eBay hid listing for 'Offering to Buy or Sell Outside of eBay' because description contained 'olaesdesign.com'; removed 2026-11-29. Tag photo showed 'OLAESDESIGN.COM' (likely the real trigger, eBay scans photos); blurred and renamed to 6.jpg."
+  "notes": "Sold-comp median ~$50 (2001-02 DBZ tees, M-XXL). Olaes asking prices $100-130 but no Olaes sold comps found. Some Olaes tees are kids' sizes; tag only says L - confirm adult size. Price $99.99 per seller; eBay sold adult 2002 DBZ tees median ~$84 (range $70-108). Kids sizes sold $20-30, so size check matters. eBay hid listing for 'Offering to Buy or Sell Outside of eBay' because description contained 'olaesdesign.com'; removed 2026-11-29. Tag photo showed 'OLAESDESIGN.COM' (likely the real trigger, eBay scans photos); blurred and renamed to 6.jpg. Still flagged after seller revised description and removed tag photo; relisting fresh without the care-tag photo."
 }

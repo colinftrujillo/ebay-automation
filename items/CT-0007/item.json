@@ -1,6 +1,6 @@
 {
   "sku": "CT-0007",
-  "status": "draft",
+  "status": "ready",
   "categoryId": "139971",
   "title": "Retroid Pocket 3+ Plus Handheld Console 4GB 128GB Black w/ Case Tested Working",
   "price": 109.99,
@@ -43,10 +43,11 @@
       "confirmed": true
     }
   },
-  "description": "<p>Retroid Pocket 3+ (Plus) Android retro handheld game console in black, 4GB RAM / 128GB storage.</p><p><b>Condition:</b> Pre-owned. Tested and working. The installed screen protector has a scratch at the top right; the screen underneath is not damaged. Normal light wear. Please see all photos.</p><p><b>Included:</b> Retroid Pocket 3+ and zippered carrying case.<br><b>Not included:</b> charger/cable, SD card.</p><p>Factory reset before shipping.</p>",
+  "description": "<p>Retroid Pocket 3+ (Plus) Android retro handheld game console in black, 4GB RAM / 128GB storage.</p><p><b>Condition:</b> Pre-owned. Tested: powers on, charges and boots to the home screen (pictured). The installed screen protector has a scratch at the top right; the screen underneath is not damaged. Normal light wear. Please see all photos.</p><p><b>Included:</b> Retroid Pocket 3+ and zippered carrying case.<br><b>Not included:</b> charger, the cable shown in photos, SD card.</p><p>Factory reset before shipping.</p>",
   "photos": [
     "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0007/1.jpg",
-    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0007/2.jpg"
+    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0007/2.jpg",
+    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0007/3.jpg"
   ],
   "comps": [
     {
@@ -322,6 +323,6 @@
       "url": ""
     }
   ],
-  "notes": "Includes zip carrying case. No charger, no SD card. Working 3+ sold median ~$100 (BIN ~$100-110, auctions $66-75); parts-only $45-65. Line on screen is the screen protector, not the glass (seller, 2026-11-29). HOLD: seller unsure it powers on (2026-11-29); don't upload batch 006 until confirmed.",
+  "notes": "Includes zip carrying case. No charger, no SD card. Working 3+ sold median ~$100 (BIN ~$100-110, auctions $66-75); parts-only $45-65. Line on screen is the screen protector, not the glass (seller, 2026-11-29). HOLD: seller unsure it powers on (2026-11-29); don't upload batch 006 until confirmed. Seller confirmed it boots and charges (2026-11-29). Frontend screenshot (console logos) kept out of listing; boot screen used as main photo.",
   "photosChecked": true
 }

@@ -3,10 +3,10 @@
   "status": "draft",
   "categoryId": "",
   "title": "",
-  "price": 0,
+  "price": 54.99,
   "bestOffer": {
-    "autoAccept": 0,
-    "minimum": 0
+    "autoAccept": 48.0,
+    "minimum": 40.0
   },
   "conditionId": 3000,
   "flaws": [
@@ -41,13 +41,21 @@
       "url": "https://bearsden.com/products/yakoda-utility-pack"
     },
     {
-      "title": "Yakoda Supply Convertible Utility Pack Preowned (different, larger model)",
+      "title": "Yakoda Supply Convertible Utility Pack Preowned",
       "price": 65,
       "size": "",
       "condition": "Pre-owned",
       "source": "eBay sold Oct 6 2026 (pasted by Colin)",
       "url": ""
+    },
+    {
+      "title": "Yakoda Convertible Utility Pack (new retail)",
+      "price": 182,
+      "size": "",
+      "condition": "New",
+      "source": "Retail (Tailwaters)",
+      "url": "https://tailwatersflyfishing.com/products/yakoda-convertible-utility-pack"
     }
   ],
-  "notes": "Label: Yakoda Supply, Designed in Colorado. Likely the standard Utility Pack (hip pack), not the Convertible. Needs category template + sold comps."
+  "notes": "Label: Yakoda Supply, Designed in Colorado. Likely the standard Utility Pack (hip pack), not the Convertible. Needs category template + sold comps. Seller confirmed: Convertible Utility Pack. Priced below the $65 used comp because of belt holes."
 }

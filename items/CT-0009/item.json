@@ -1,6 +1,6 @@
 {
   "sku": "CT-0009",
-  "status": "ready",
+  "status": "listed",
   "categoryId": "22696",
   "title": "Yakoda Supply Convertible Utility Pack Black Multicam Camo Hip Pack Fishing",
   "price": 54.99,
@@ -74,5 +74,6 @@
     }
   ],
   "notes": "Label: Yakoda Supply, Designed in Colorado. Likely the standard Utility Pack (hip pack), not the Convertible. Needs category template + sold comps. Seller confirmed: Convertible Utility Pack. Priced below the $65 used comp because of belt holes.",
-  "photosChecked": true
+  "photosChecked": true,
+  "listedAt": "2026-11-30T05:09:44Z"
 }

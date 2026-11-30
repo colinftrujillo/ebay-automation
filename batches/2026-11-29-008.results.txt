@@ -1,0 +1,5 @@
+Results for batch 008 (pasted by seller 2026-11-29):
+CT-0003 Failure: duplicate of existing listing 267858511279 (already live from batch 004).
+CT-0004, CT-0005, CT-0006 Failure: condition id 3000 invalid for Video Games. Fixed (4000/5000/4000) in batch 010.
+CT-0007, CT-0008, CT-0009 Warning (listed). Item IDs lost to spreadsheet rounding (2.67859E+11).
+Warnings on all rows: Best Offer items can't require immediate payment; funds may be held (informational).

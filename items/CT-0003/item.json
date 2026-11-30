@@ -1,6 +1,6 @@
 {
   "sku": "CT-0003",
-  "status": "ready",
+  "status": "listed",
   "categoryId": "15687",
   "title": "Lacoste Pima Cotton Crew Neck Tee Mens XXL 2XL FR 7 Black Regular Fit Croc Logo",
   "price": 19.99,
@@ -160,5 +160,6 @@
     }
   ],
   "notes": "Used XL/XXL Pima tee sold median ~$15 (range $10-25); NWT ~$30-35. Retail ~$55-70.",
-  "photosChecked": true
+  "photosChecked": true,
+  "ebayItemId": "267858511279"
 }

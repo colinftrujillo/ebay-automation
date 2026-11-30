@@ -133,6 +133,7 @@ Find sold prices for comparable items: same brand and line, similar size, same c
   | 3010 | Pre-owned – Fair (visible flaws or heavy wear) |
 
   For other categories, check the template's condition tab.
+  **Video Games (139973) rejects 3000.** Use 1000 New, 2750 Like New, 4000 Very Good, 5000 Good, 6000 Acceptable, 7000 For parts.
 - **Description:** short, simple HTML covering:
   - what the item is
   - size and measurements (if known)

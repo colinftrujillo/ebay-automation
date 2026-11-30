@@ -1,6 +1,6 @@
 {
   "sku": "CT-0008",
-  "status": "draft",
+  "status": "ready",
   "categoryId": "87098",
   "title": "Fishpond Net Holster FPNH Fly Fishing Landing Net Holder Belt Pack Gray Orange",
   "price": 19.99,
@@ -9,7 +9,9 @@
     "minimum": 14.0
   },
   "conditionId": 3000,
-  "flaws": [],
+  "flaws": [
+    "Light wear; slight fraying of the orange edge binding along the top edge (back side)"
+  ],
   "measurements": {},
   "specifics": {
     "Brand": {
@@ -23,10 +25,17 @@
     "Color": {
       "value": "Gray",
       "confirmed": true
+    },
+    "Material": {
+      "value": "Nylon",
+      "confirmed": false
     }
   },
-  "description": "",
-  "photos": [],
+  "description": "<p>Fishpond Net Holster landing net holder for fly fishing, gray with orange trim. Holds a landing net securely on a wading belt, pack or boat frame. Back has webbing loops and a snap strap for mounting.</p><p><b>Condition:</b> Pre-owned. Light wear. Slight fraying of the orange edge binding along the top edge. Snap works. Please see all photos.</p><p><b>Included:</b> net holster only. Net and belt not included.</p>",
+  "photos": [
+    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0008/1.jpg",
+    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0008/2.jpg"
+  ],
   "comps": [
     {
       "title": "Fishpond Landing Net Holster FPNH Gray Orange",
@@ -61,5 +70,5 @@
       "url": ""
     }
   ],
-  "notes": "Fishpond Net Holster (FPNH model per comps; confirm on tag). Retail ~$25. Used sold $16.95-17.90. Awaiting condition + back photo."
+  "notes": "Fishpond Net Holster (FPNH model per comps; confirm on tag). Retail ~$25. Used sold $16.95-17.90. Awaiting condition + back photo. Back photo received; listed as pre-owned (3000)."
 }

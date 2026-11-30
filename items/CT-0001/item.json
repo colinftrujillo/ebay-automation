@@ -1,0 +1,48 @@
+{
+  "sku": "CT-0001",
+  "status": "ready",
+  "categoryId": "15687",
+  "title": "Polo Ralph Lauren Polo Bear Graphic Tee Mens XXL 2XL Charcoal Gray Tweed Blazer",
+  "price": 34.99,
+  "bestOffer": { "autoAccept": 30.00, "minimum": 24.00 },
+  "conditionId": 3000,
+  "flaws": [
+    "Light overall wear and minor pilling",
+    "A few loose threads / light fraying at the bottom hem corners (seen in front photo)"
+  ],
+  "measurements": {},
+  "specifics": {
+    "Brand": { "value": "Polo Ralph Lauren", "confirmed": true },
+    "Size Type": { "value": "Regular", "confirmed": true },
+    "Size": { "value": "2XL", "confirmed": true },
+    "Color": { "value": "Gray", "confirmed": true },
+    "Department": { "value": "Men", "confirmed": true },
+    "Type": { "value": "T-Shirt", "confirmed": true },
+    "Style": { "value": "Casual", "confirmed": false },
+    "Theme": { "value": "Animals", "confirmed": false },
+    "Sleeve Length": { "value": "Short Sleeve", "confirmed": true },
+    "Character": { "value": "Polo Bear", "confirmed": true },
+    "Pattern": { "value": "Graphic Print", "confirmed": true },
+    "Neckline": { "value": "Crew Neck", "confirmed": true },
+    "Country of Origin": { "value": "Philippines", "confirmed": true },
+    "Fit": { "value": "Classic", "confirmed": false },
+    "Vintage": { "value": "No", "confirmed": true },
+    "Fabric Type": { "value": "Jersey", "confirmed": false },
+    "Accents": { "value": "Logo", "confirmed": true },
+    "Product Line": { "value": "Polo Bear", "confirmed": true },
+    "Handmade": { "value": "No", "confirmed": true },
+    "Personalize": { "value": "No", "confirmed": true }
+  },
+  "description": "<p>Polo Ralph Lauren Polo Bear graphic tee in charcoal heather gray. The bear wears a herringbone tweed blazer, denim shirt, plaid shirt, red bandana, jeans and boots, with \"Polo Bear by Ralph Lauren\" and signature printed below.</p><p><b>Size:</b> Men's XXL (tag: XXL / TTG / EEG / 190/108B).</p><p><b>Condition:</b> Pre-owned, good. Light wear and minor pilling. Graphic is bright and intact. A few loose threads / light fraying at the bottom hem corners. No holes or stains seen. Please see all photos.</p><p><b>Made in:</b> Philippines. Crew neck, short sleeve.</p>",
+  "photos": [
+    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0001/1.jpg",
+    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0001/2.jpg",
+    "https://raw.githubusercontent.com/colinftrujillo/ebay-automation/main/items/CT-0001/3.jpg"
+  ],
+  "comps": [
+    { "title": "Poshmark sold: used Polo Bear tees, XL/XXL", "price": "25-42", "size": "XL/XXL", "condition": "Pre-owned", "source": "Poshmark (sold)", "url": "" },
+    { "title": "Poshmark sold: short sleeve Polo Bear tees", "price": "17-35", "size": "various", "condition": "Pre-owned", "source": "Poshmark (sold)", "url": "" },
+    { "title": "eBay asking: pre-owned Polo Bear tees", "price": "15-60 (median ~35)", "size": "various", "condition": "Pre-owned", "source": "eBay asking (web search)", "url": "" }
+  ],
+  "notes": "Researched in CLAUDE.md (Nov 2026); comp URLs not saved. Material left blank: no care tag photo. Expect sale ~$25-30. Old drafts-template listing of CT-0001 should be deleted in Seller Hub before uploading."
+}

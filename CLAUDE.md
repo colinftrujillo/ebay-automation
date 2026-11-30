@@ -153,7 +153,7 @@ eBay copies the photos to its own servers when it imports the file.
 ### 7. Build the upload file
 
 1. Copy the category's template from `templates/` into `batches/<date>-<nnn>.csv`. Keep its info lines and header row exactly.
-2. Add one row per item:
+2. Add one row per item **directly under the header row**, in the template's blank placeholder lines, not after the Info lines. eBay ignores rows placed after the Info block. `build_batch.py` does this:
    - Action: the "add" value the template uses
    - SKU, Category ID, Title, Price, Quantity
    - Photo URLs, Condition ID, Description
